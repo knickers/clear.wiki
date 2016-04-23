@@ -1,19 +1,19 @@
-[Clear::defaults](#cleardefaults)  
+[Clear::extract](#clearextract)  
 [Clear::model](#clearmodel)  
 [Clear::redirect](#clearredirect)  
 [Clear::template](#cleartemplate)
 
 
-# Clear::defaults
+# Clear::extract
 
 ```php
-array defaults(array $input, array $defaults)
+array extract(array $input, array $extract)
 ```
 
 Returns a new array with only the specified values extracted from the given array. It will also fill in any allowed missing values and throw exceptions for required values. Can be used for validating user input forms.
 
 ```php
-$model->insert(Clear::defaults($_POST, array(
+$model->insert(Clear::extract($_POST, array(
 	'name' => Clear::REQUIRED,
 	'date' => Clear::NOTSET,
 	'notes' => '',
