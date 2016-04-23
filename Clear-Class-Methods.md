@@ -37,4 +37,24 @@ echo Clear::model('example/todo/todo', true);
 ```shell
 $ /var/www/html/clear-sql.model.php
 $ /var/www/html/example/todo/todo.model.php
+``
+
+# Clear::redirect
+
+Function Signature: `Clear::redirect(string $URL, int $code=303): die`
+
+Redirect the user's browser to the specified relative URL. `/` is the index of the site. Kills the currently executing script with `die();`.
+
+```php
+Clear::redirect('/');
+Clear::redirect('/example/todo');
+Clear::redirect('/new/page', 301);
 ```
+
+ Code | Status
+------|-------
+ 301  | Moved Permanently
+ 302  | Found
+ 303  | Se Other (for POST-redirect-GET calls)
+ 304  | Not Modified
+ 307  | Temporary Redirect
