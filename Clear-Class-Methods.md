@@ -21,3 +21,19 @@ $model->insert(Clear::defaults($_POST, array(
  OPTIONAL      | Skip the value if it's missing.
  REQUIRED      | Throw an exception if the value is missing or empty,
  ALLOWED_EMPTY | Throw an exception if the value is missing.
+
+## Clear::model
+
+Function Signature: `Clear::model(string $file, boolean $return=false): mixed`
+
+Includes a PHP file that has the name like `/$file.model.php` relative to the base directory of the project. Optionally can return the file name string instead of including the file.
+
+```php
+echo Clear::model('clear-sql', true);
+echo Clear::model('example/todo/todo', true);
+```
+
+```shell
+> /var/www/html/clear-sql.model.php
+> /var/www/html/example/todo/todo.model.php
+```
