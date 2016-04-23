@@ -6,7 +6,9 @@
 
 # Clear::defaults
 
-Function Signature: `Clear::defaults(array $input, array $defaults): array`
+```php
+array defaults(array $input, array $defaults)
+```
 
 Returns a new array with only the specified values extracted from the given array. It will also fill in any allowed missing values and throw exceptions for required values. Can be used for validating user input forms.
 
@@ -29,7 +31,9 @@ $model->insert(Clear::defaults($_POST, array(
 
 # Clear::model
 
-Function Signature: `Clear::model(string $file, boolean $return=false): mixed`
+```php
+mixed model(string $file [, boolean $return = false])
+```
 
 Includes a PHP file that has the name like `$file.model.php` relative to the base directory of the project. The file name can be a relative path to the file. Optionally can return the file name string instead of including the file.
 
@@ -45,7 +49,9 @@ $ /var/www/html/example/todo/todo.model.php
 
 # Clear::redirect
 
-Function Signature: `Clear::redirect(string $URL, int $code=303): die`
+```php
+die redirect(string $URL [, int $code = 303])
+```
 
 Redirect the user's browser to the specified relative URL. `/` is the index of the site. Kills the currently executing script with `die();`.
 
@@ -65,7 +71,9 @@ Clear::redirect('/new/page', 301);
 
 # Clear::template
 
-Function Signature: `Clear::template(string $file, boolean $return=false): mixed`
+```php
+mixed template(string $file [, boolean $return = false])
+```
 
 Includes a PHP file that has a name like `$file.php` relative to the base directory of the project. The file name can be a relative path to the file. Optionally can return the file name string instead of including the file. It's common in many languages (such as Ruby) to use an underscore prefix (_) to denote template views, but any file can be included through the `template` method.
 
