@@ -1,6 +1,7 @@
 [Clear::defaults](#cleardefaults)  
 [Clear::model](#clearmodel)  
-[Clear::redirect](#clearredirect)
+[Clear::redirect](#clearredirect)  
+[Clear::template](#cleartemplate)
 
 
 # Clear::defaults
@@ -66,7 +67,7 @@ Clear::redirect('/new/page', 301);
 
 Function Signature: `Clear::template(string $file, boolean $return=false): mixed`
 
-Includes a PHP file that has the name like `$file.php` relative to the base directory of the project. The file name can be a relative path to the file. Optionally can return the file name string instead of including the file. It's common in many languages (such as Ruby) to use an underscore prefix `\_` to denote template views, but any file can be included through the `template` method.
+Includes a PHP file that has a name like `$file.php` relative to the base directory of the project. The file name can be a relative path to the file. Optionally can return the file name string instead of including the file. It's common in many languages (such as Ruby) to use an underscore prefix (_) to denote template views, but any file can be included through the `template` method.
 
 ```php
 echo Clear::template('_header', true);
