@@ -1,4 +1,3 @@
-# Clear Class Methods
 
 ## Clear::defaults
 
