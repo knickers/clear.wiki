@@ -40,7 +40,7 @@ echo Clear::model('example/todo/todo', true);
 ```shell
 $ /var/www/html/clear-sql.model.php
 $ /var/www/html/example/todo/todo.model.php
-``
+```
 
 # Clear::redirect
 
