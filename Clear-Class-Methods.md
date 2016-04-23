@@ -1,3 +1,6 @@
+[Clear::defaults](#cleardefaults)
+[Clear::model](#clearmodel)
+[Clear::redirect](#clearredirect)
 
 
 # Clear::defaults
