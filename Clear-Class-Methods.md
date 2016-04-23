@@ -58,6 +58,6 @@ Clear::redirect('/new/page', 301);
 ------|-------
  301  | Moved Permanently
  302  | Found
- 303  | Se Other (for POST-redirect-GET calls)
+ 303  | See Other (for POST-redirect-GET calls)
  304  | Not Modified
  307  | Temporary Redirect
