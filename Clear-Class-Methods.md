@@ -1,5 +1,6 @@
 
-## Clear::defaults
+
+# Clear::defaults
 
 Function Signature: `Clear::defaults(array $input, array $defaults): array`
 
@@ -22,7 +23,7 @@ $model->insert(Clear::defaults($_POST, array(
  REQUIRED      | Throw an exception if the value is missing or empty,
  ALLOWED_EMPTY | Throw an exception if the value is missing.
 
-## Clear::model
+# Clear::model
 
 Function Signature: `Clear::model(string $file, boolean $return=false): mixed`
 
