@@ -1,3 +1,3 @@
-Welcome to the clear wiki!
+Welcome to the Clear documentation
 
-[Clear Class Methods](https://github.com/knickers/clear/wiki/Clear-Methods)
+[Clear Class Methods](https://github.com/knickers/clear/wiki/Clear-Class-Methods)
