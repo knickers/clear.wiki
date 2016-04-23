@@ -15,9 +15,9 @@ $model->insert(Clear::defaults($_POST, array(
 
 #### Constants
 
- Name         | Description
---------------|------------
-NOTSET        | Skip the value if it's missing or empty.
-OPTIONAL      | Skip the value if it's missing.
-REQUIRED      | Throw an exception if the value is missing or empty,
-ALLOWED_EMPTY | Throw an exception if the value is missing.
+ Name          | Description
+---------------|------------
+ NOTSET        | Skip the value if it's missing or empty.
+ OPTIONAL      | Skip the value if it's missing.
+ REQUIRED      | Throw an exception if the value is missing or empty,
+ ALLOWED_EMPTY | Throw an exception if the value is missing.
