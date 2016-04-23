@@ -1,8 +1,8 @@
- Name        | Description | Example
--------------|-------------|--------
- CURFILE     | Current file name including file extension | `index.php`
- CURFILENAME | Current file name without extension | `index`
- CURDIR      | Current working directory | `/var/www/html/example/todo`
- BASEDIR     | Base directory of the project | `/var/www/html`
- BASEURL     | Base URL, protocol://domain | `https://example.com`
- RELURL      | Relative URL, URL path after the Base URL | `/example/todo`
+ Name        | Example | Description
+-------------|---------|------------
+ CURFILE     | `index.php`          | Current file name including file extension
+ CURFILENAME | `index`              | Current file name without extension
+ CURDIR      | `/var/www/html/example/todo` | Current working directory
+ BASEDIR     | `/var/www/html`      | Base directory of the project
+ BASEURL     | `https://example.com`| Base URL, protocol://domain
+ RELURL      | `/example/todo`      | Relative URL, URL path after the Base URL
