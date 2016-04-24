@@ -46,9 +46,9 @@ Remove `$cut` string from the left and right side of `$input` string if it match
 
 ```php
 $cut = 'big';
+echo cut('bigHellobig', $cut);
 echo cut('bigHello', $cut);
 echo cut('Hellobig', $cut);
-echo cut('bigHellobig', $cut);
 echo cut('Hello', $cut);
 ```
 
