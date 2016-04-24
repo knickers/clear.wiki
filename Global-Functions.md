@@ -4,7 +4,7 @@
 string lcut(string $input, string $cut)
 ```
 
-Remove `$cut` string from the left side of `$input` string if it matches, otherwise return `$input` unaltered.
+Remove `$cut` string from the left side of `$input` string if it matches, otherwise return `$input` unaltered. This is opposed to `ltrim` which only trims 1 character at a time.
 
 ```php
 $cut = 'big';
@@ -23,7 +23,7 @@ $ Hello
 string rcut(string $input, string $cut)
 ```
 
-Remove `$cut` string from the right side of `$input` string if it matches, otherwise return `$input` unaltered.
+Remove `$cut` string from the right side of `$input` string if it matches, otherwise return `$input` unaltered. This is opposed to `rtrim` which only trims 1 character at a time.
 
 ```php
 $cut = 'Bob';
@@ -42,7 +42,7 @@ $ Hello
 string cut(string $input, string $cut)
 ```
 
-Remove `$cut` string from the left and right side of `$input` string if it matches, otherwise return `$input` unaltered.
+Remove `$cut` string from the left and right side of `$input` string if it matches, otherwise return `$input` unaltered. This is opposed to `trim` which only trims 1 character at a time.
 
 ```php
 $cut = 'big';
