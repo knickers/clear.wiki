@@ -1,7 +1,7 @@
 # lcut
 
 ```php
-string lcut(string $input, $string $cut)
+string lcut(string $input, string $cut)
 ```
 
 Remove `$cut` string from the left side of `$input` string if it matches, otherwise return `$input` unaltered.
@@ -20,7 +20,7 @@ $ Hello
 # rcut
 
 ```php
-string rcut(string $input, $string $cut)
+string rcut(string $input, string $cut)
 ```
 
 Remove `$cut` string from the right side of `$input` string if it matches, otherwise return `$input` unaltered.
@@ -39,7 +39,7 @@ $ Hello
 # cut
 
 ```php
-string cut(string $input, $string $cut)
+string cut(string $input, string $cut)
 ```
 
 Remove `$cut` string from the left and right side of `$input` string if it matches, otherwise return `$input` unaltered.
