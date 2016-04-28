@@ -1,5 +1,6 @@
 [Clear::extract](#clearextract)  
 [Clear::model](#clearmodel)  
+[Clear::randomString](#clearrandomString)  
 [Clear::redirect](#clearredirect)  
 [Clear::template](#cleartemplate)
 
@@ -45,6 +46,22 @@ echo Clear::model('example/todo/todo', true);
 ```shell
 $ /var/www/html/clear-sql.model.php
 $ /var/www/html/example/todo/todo.model.php
+```
+
+# Clear::randomString
+
+```php
+string randomString(int $len = 30)
+```
+
+Get a random string from `/dev/urandom`. Possible characters are `a-z` `A-Z` `0-9` `-` `_`.
+
+```php
+echo Clear::randomString();
+```
+
+```php
+3uAoOpQKReK_NyIh-MdvUZCaIU3885
 ```
 
 # Clear::redirect
