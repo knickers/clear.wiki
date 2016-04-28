@@ -1,6 +1,6 @@
 [Clear::extract](#clearextract)  
 [Clear::model](#clearmodel)  
-[Clear::randomString](#clearrandomString)  
+[Clear::randomString](#clearrandomstring)  
 [Clear::redirect](#clearredirect)  
 [Clear::template](#cleartemplate)
 
