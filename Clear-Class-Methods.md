@@ -51,7 +51,7 @@ $ /var/www/html/example/todo/todo.model.php
 # Clear::randomString
 
 ```php
-string randomString(int $len = 30)
+string randomString([int $len = 30])
 ```
 
 Get a random string from `/dev/urandom`. Possible characters are `a-z` `A-Z` `0-9` `-` `_`.
