@@ -15,6 +15,7 @@ Returns a new array with only the specified values extracted from the given arra
 
 ```php
 $model->insert(Clear::extract($_POST, array(
+	// key => default value
 	'name' => Clear::REQUIRED,
 	'date' => Clear::NOTSET,
 	'notes' => '',
